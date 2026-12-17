@@ -469,7 +469,8 @@
               "examples/use-cases/financial-analysis",
               "examples/finance/agentic-trading-gemini",
               "examples/finance/prediction-markets-polymarket",
-              "examples/finance/prediction-markets-kalshi"
+              "examples/finance/prediction-markets-kalshi",
+              "examples/finance/defi-pool-risk-review"
             ]
           },
           {
